@@ -1,5 +1,3 @@
-# Continuous Integration
-
 A feladat során elvégeztük a házi feladat fordítását és tesztelését a Travis CI segítségével.
 
 Feladatok:
