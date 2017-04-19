@@ -13,3 +13,7 @@ Ezután már csak a tesztek futtatása maradt. Ennek megfelelően Nuget csomagk�
 
 ![](http://puu.sh/vpaHi/7b8295bf36.png)
 
+Látható, hogy a teszteket felfedezte és sikerrel futtatta:
+
+![](http://puu.sh/vpaKt/e089496e93.png)
+
