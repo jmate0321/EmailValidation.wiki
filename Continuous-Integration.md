@@ -5,13 +5,11 @@ Feladatok:
 * .travis.yml fájl létrehozása
 * Változások véglegesítése és feltöltése
 
-Az elkészített .yml fájl:
+Az elkészített [.yml fájl](https://github.com/jmate0321/EmailValidation/blob/master/.travis.yml):
 
-`language: csharp
-solution: EmailValidation.sln`
+![](http://puu.sh/vpaFv/de66b7aed3.png)
 
 Ezután már csak a tesztek futtatása maradt. Ennek megfelelően Nuget csomagként telepítettük az NUnit tesztelő keretrendszert, majd módosítottuk a konfigurációs fájlt, hogy futtassa le a teszteket is:
 
-- xbuild /p:Configuration=Release EmailValidation.sln
-- mono ./packages/NUnit.ConsoleRunner.*/tools/nunit3-console.exe ./UnitTests/bin/Release/UnitTests.dll
+![](http://puu.sh/vpaHi/7b8295bf36.png)
 
