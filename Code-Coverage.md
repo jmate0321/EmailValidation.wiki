@@ -19,3 +19,5 @@ Kimenet: `Coverage data uploaded to coveralls.`
 ![](http://puu.sh/vvOXd/aa7bec5dbc.jpg)
 
 Ezután következett a Travis integráció. Ehhez módosítottuk a meglévő [konfigurációs fájlt](https://github.com/jmate0321/EmailValidation/blob/master/.travis.yml), melybe felvettük az előbbi lépéseket.
+
+A project Coveralls oldala [itt található](https://coveralls.io/github/jmate0321/EmailValidation).
