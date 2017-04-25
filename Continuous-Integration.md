@@ -17,4 +17,4 @@ Látható, hogy a teszteket felfedezte és sikerrel futtatta:
 
 ![](http://puu.sh/vpaKt/e089496e93.png)
 
-Az project oldala [itt található](https://travis-ci.org/jmate0321/EmailValidation).
+A project oldala [itt található](https://travis-ci.org/jmate0321/EmailValidation).
