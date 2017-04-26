@@ -23,3 +23,7 @@ A folyamat egyszerűsítése érdekében az előző két, abszolút útvonalakat
 ![](http://puu.sh/vvTAl/6c4c11c1b8.png)
 
 A project Coveralls oldala [itt található](https://coveralls.io/github/jmate0321/EmailValidation).
+
+A README-ben elhelyezett badge:
+
+![](http://puu.sh/vxdhp/acb955a9bc.png)
