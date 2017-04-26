@@ -18,3 +18,8 @@ Látható, hogy a teszteket felfedezte és sikerrel futtatta:
 ![](http://puu.sh/vpaKt/e089496e93.png)
 
 A project oldala [itt található](https://travis-ci.org/jmate0321/EmailValidation).
+
+
+A README-ben elhelyezett badge:
+
+![](http://puu.sh/vxdhp/acb955a9bc.png)
