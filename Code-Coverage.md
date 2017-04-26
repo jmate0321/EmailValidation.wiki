@@ -4,9 +4,9 @@ Első lépésként hozzáadtuk a projekthez az [OpenCover](https://github.com/op
 
 `OpenCover.Console.exe -register:user -target:"C:\EmailValidation\packages\NUnit.ConsoleRunner.3.6.1\tools\nunit3-console.exe" "-targetargs:""C:\EmailValidation\UnitTests\bin\Debug\UnitTests.dll"" " -output:./opencoverCoverage.xml`
 
-Ennek az eredménye a következő:
+Az eszköz által generált fájl a következőképpen néz ki:
 
-![](http://puu.sh/vvOPu/89e2ba67f5.png)
+![](http://puu.sh/vxcdH/a42cbe79d7.png)
 
 Az így kapott kimenet feldolgozásához telepítettük a [coveralls.net](https://github.com/csmacnz/coveralls.net) csomagot is, melyet szintén futtattunk lokálisan:
 
